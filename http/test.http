@@ -1,0 +1,33 @@
+POST http://localhost:3000/user
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4ifQ.nWvRCCODJPm-l2IBLgdNvh-eOboqa9zoyhsfDLi3PIg
+
+{
+    "username": "joe123",
+    "email": "joe@test.com",
+    "cellphone": "9999999999"
+}
+
+
+###
+GET http://localhost:3000/user
+
+###
+PATCH http://localhost:3000/user/eb063cf3-5771-4182-9d5e-b2991e79b998
+Content-Type: application/json
+
+{
+    "username": "joe111113"
+}
+
+
+###
+DELETE http://localhost:3000/user/eb063cf3-5771-4182-9d5e-b2991e79b998
+
+###
+POST http://localhost:3000/admin/login
+Content-Type: application/json
+
+{
+    "key": "12345"
+}
